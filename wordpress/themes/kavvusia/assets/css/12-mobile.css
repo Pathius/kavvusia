@@ -1,0 +1,278 @@
+/*
+ * Tablet and mobile.
+ * Loaded last so it can override everything above.
+ */
+
+@media (max-width:1080px) {
+  .kv-tools .dgwt-wcas-search-wrapp {
+    width: 200px;
+  }
+  .kv-hero .wp-block-columns,
+  .kv-hero.wp-block-columns {
+    flex-wrap: wrap !important;
+  }
+  .kv-hero > .wp-block-columns > .wp-block-column,
+  .kv-hero.wp-block-columns > .wp-block-column {
+    flex-basis: 100% !important;
+  }
+  .kv-hero__art .wp-block-image {
+    margin: 0 auto;
+    max-width: 340px;
+  }
+  .kv-methods {
+    flex-wrap: wrap !important;
+  }
+  .kv-methods > .wp-block-column {
+    flex-basis: calc(50% - 11px) !important;
+  }
+  .kv-cheat,
+  .kv-team {
+    flex-wrap: wrap !important;
+  }
+  .kv-cheat > .wp-block-column,
+  .kv-team > .wp-block-column {
+    flex-basis: calc(50% - 9px) !important;
+  }
+  .kv-account .woocommerce:has(.woocommerce-MyAccount-navigation) {
+    grid-template-columns: minmax(0,1fr);
+  }
+  .kv-account .woocommerce-MyAccount-navigation ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .kv-posts .wp-block-post-template {
+    grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+  }
+}
+
+@media (max-width:781px) {
+  .kv-footer__cols {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px 18px;
+  }
+  .kv-footer__cols > .wp-block-column:first-child {
+    grid-column: 1/-1;
+  }
+  .kv-step {
+    gap: 18px !important;
+  }
+  .kv-pd {
+    gap: 26px !important;
+  }
+  .kv-account .u-columns.col2-set {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width:640px) {
+  .kv-header {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  .kv-header__row {
+    gap: 10px;
+  }
+  .kv-logo img {
+    height: 40px !important;
+  }
+  .kv-tools .dgwt-wcas-search-wrapp {
+    display: none;
+  }
+  .kv-icon a,
+  .kv-icon .wc-block-mini-cart__button,
+  .kv-nav .wp-block-navigation__responsive-container-open {
+    width: 42px;
+    height: 42px;
+  }
+  .kv-tools {
+    gap: 8px;
+  }
+  .kv-hero {
+    padding-top: 8px;
+    padding-bottom: 36px;
+  }
+  .kv-hero__title {
+    font-size: clamp(40px,11.5vw,50px) !important;
+  }
+  .kv-hero--home .is-style-kv-lead {
+    font-size: 17.5px;
+  }
+  .kv-hero__art .wp-block-image {
+    max-width: 250px;
+  }
+  .kv-hero--home .kv-hero__art .wp-block-image {
+    max-width: 320px;
+  }
+  .kv-hero .wp-block-buttons .wp-block-button {
+    flex: 1;
+  }
+  .kv-hero .wp-block-button__link {
+    width: 100%;
+  }
+  .wp-block-button__link {
+    font-size: 16.5px;
+    padding: 14px 24px;
+  }
+  .wp-block-button.is-style-outline > .wp-block-button__link {
+    padding: 11.5px 21.5px;
+  }
+  .kv-methods {
+    margin-top: 26px !important;
+    gap: 12px;
+  }
+  .kv-method .wp-block-image {
+    max-width: 150px;
+  }
+  .kv-method h3 {
+    font-size: 21px;
+  }
+  .kv-method p {
+    font-size: 14px;
+  }
+  .kv-boxsec {
+    padding-top: 40px;
+    padding-bottom: 56px;
+  }
+  .kv-boxstage {
+    padding-top: 190px;
+  }
+  .kv-peek {
+    width: 240px;
+  }
+  .is-style-kv-plama {
+    padding: 80px 34px 84px !important;
+  }
+  .kv-step-wrap {
+    padding-top: 34px;
+    padding-bottom: 34px;
+  }
+  .kv-step__art .wp-block-image {
+    max-width: 230px;
+  }
+  .is-style-kv-num {
+    font-size: 16px !important;
+    padding: 3px 12px;
+  }
+  .kv-cheat {
+    gap: 10px;
+  }
+  .kv-cheat .is-style-kv-panel {
+    padding: 14px;
+    border-radius: 16px;
+  }
+  .kv-cheat h3 {
+    font-size: 18px;
+  }
+  .is-style-kv-sciaga td {
+    font-size: 13.5px;
+  }
+  .kv-team > .wp-block-column {
+    flex-basis: 100% !important;
+  }
+  .kv-member {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    text-align: left;
+    padding: 12px 16px !important;
+  }
+  .kv-member .is-style-kv-avatar {
+    width: 52px;
+    height: 52px;
+    font-size: 22px;
+    margin: 0 !important;
+    flex-shrink: 0;
+  }
+  .kv-member h3 {
+    font-size: 19px;
+    margin: 0;
+  }
+  .is-style-kv-panel,
+  .is-style-kv-panel-peach {
+    padding: 20px;
+    border-radius: 20px;
+  }
+  .kv-posts .wp-block-post-template {
+    grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+    gap: 12px;
+  }
+  .is-style-kv-karta {
+    border-radius: 18px;
+  }
+  .kv-karta__cover {
+    aspect-ratio: 16/9;
+  }
+  .kv-karta__body {
+    padding: 12px 13px 14px;
+    gap: 5px;
+  }
+  .kv-karta__body .wp-block-post-title {
+    font-size: 17px;
+  }
+  .kv-karta__body .wp-block-post-excerpt {
+    font-size: 13.5px;
+  }
+  .is-style-kv-chipy {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 2px 16px 6px;
+  }
+  .is-style-kv-chipy li {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+  .kv-toc {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-left: -16px;
+    margin-right: -16px;
+    padding: 2px 16px 6px;
+  }
+  .kv-toc > * {
+    flex-shrink: 0;
+  }
+  .kv-cover-big {
+    aspect-ratio: 16/10;
+    border-radius: 20px;
+  }
+  .kv-prose {
+    font-size: 17.5px;
+  }
+  .kv-footer {
+    padding-top: 40px;
+    padding-bottom: 24px;
+  }
+  .kv-footer__logo img {
+    height: 48px;
+  }
+  .kv-footer h4 {
+    font-size: 15.5px;
+    margin-bottom: 6px;
+  }
+  .kv-footer__links li {
+    font-size: 14.5px;
+    margin: 5px 0;
+  }
+  .kv-footer__legal {
+    margin-top: 28px !important;
+    padding-top: 16px;
+    font-size: 12.5px;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .kv-fgrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  * {
+    transition: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

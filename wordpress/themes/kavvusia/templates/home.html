@@ -1,0 +1,57 @@
+<!-- wp:template-part {"slug":"header","tagName":"div","area":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"kv-main kv-blog","layout":{"type":"constrained"}} -->
+<main class="wp-block-group kv-main kv-blog"><!-- wp:columns {"verticalAlignment":"center","align":"wide","className":"kv-hero"} -->
+<div class="wp-block-columns alignwide are-vertically-aligned-center kv-hero"><!-- wp:column {"verticalAlignment":"center","width":"58%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:58%"><!-- wp:woocommerce/breadcrumbs /-->
+
+<!-- wp:heading {"level":1,"fontSize":"display"} -->
+<h1 class="wp-block-heading has-display-font-size">Blog</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"is-style-kv-lead"} -->
+<p class="is-style-kv-lead">Przepisy, porady i trochę życia palarni. Krótko, po ludzku, bez snobizmu.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center","className":"kv-hero__art"} -->
+<div class="wp-block-column is-vertically-aligned-center kv-hero__art"><!-- wp:image {"sizeSlug":"full","className":"is-style-kv-plamy-losos"} -->
+<figure class="wp-block-image size-full is-style-kv-plamy-losos"><img src="/wp-content/themes/kavvusia/assets/images/kubki.png" alt="Dwie dłonie stukają się kubkami kawy"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:categories {"align":"wide","className":"is-style-kv-chipy"} /-->
+
+<!-- wp:query {"queryId":21,"query":{"perPage":9,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true},"align":"wide","className":"kv-posts"} -->
+<div class="wp-block-query alignwide kv-posts"><!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+<!-- wp:group {"className":"is-style-kv-karta","layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-kv-karta"><!-- wp:post-featured-image {"isLink":true,"className":"kv-karta__cover"} /-->
+
+<!-- wp:group {"className":"kv-karta__body","layout":{"type":"default"}} -->
+<div class="wp-block-group kv-karta__body"><!-- wp:post-terms {"term":"category","className":"kv-post-meta"} /-->
+
+<!-- wp:post-title {"level":3,"isLink":true} /-->
+
+<!-- wp:post-excerpt {"moreText":"Czytaj →","excerptLength":18} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"}} -->
+<!-- wp:query-pagination-previous {"label":"Nowsze"} /-->
+
+<!-- wp:query-pagination-numbers /-->
+
+<!-- wp:query-pagination-next {"label":"Starsze"} /-->
+<!-- /wp:query-pagination -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>Nic tu jeszcze nie ma.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"div","area":"footer"} /-->

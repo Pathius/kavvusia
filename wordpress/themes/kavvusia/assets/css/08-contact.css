@@ -1,0 +1,107 @@
+/*
+ * Contact form (Contact Form 7 plugin).
+ */
+
+.kv-fgrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.kv-fgrid .kv-full {
+  grid-column: 1/-1;
+}
+
+.kv-fgrid p {
+  margin: 0;
+}
+
+.kv-fgrid label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.wpcf7 input[type=text],
+.wpcf7 input[type=email],
+.wpcf7 select,
+.wpcf7 textarea {
+  border: var(--kv-b);
+  border-radius: 14px;
+  background: var(--kv-paper);
+  font: inherit;
+  font-size: 17px;
+  font-weight: 400;
+  padding: 13px 16px;
+  width: 100%;
+  margin-top: 6px;
+  color: var(--kv-ink);
+}
+
+.wpcf7 textarea {
+  min-height: 150px;
+  height: 150px;
+  resize: vertical;
+}
+
+.wpcf7 .wpcf7-acceptance label {
+  flex-direction: row;
+  font-weight: 500;
+}
+
+.wpcf7 .wpcf7-acceptance input {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--kv-ink);
+}
+
+.wpcf7-submit {
+  margin-top: 22px;
+  background: var(--kv-ink);
+  color: var(--kv-paper);
+  border: 0;
+  border-radius: 999px;
+  font: 700 18px var(--kv-head);
+  padding: 15px 30px;
+  cursor: pointer;
+}
+
+.wpcf7-not-valid-tip {
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.wpcf7 form .wpcf7-response-output {
+  border: var(--kv-b) !important;
+  border-radius: 14px;
+  padding: 12px 16px !important;
+  margin: 18px 0 0 !important;
+  font-weight: 600;
+}
+
+.wpcf7 form.sent .wpcf7-response-output {
+  background: var(--wp--preset--color--sage);
+}
+
+.kv-fgrid {
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+}
+
+@media (max-width:640px) {
+  .kv-fgrid {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+
+.wpcf7 input,
+.wpcf7 select,
+.wpcf7 textarea {
+  max-width: 100%;
+}
+
+.wpcf7-form-control-wrap {
+  display: block;
+}

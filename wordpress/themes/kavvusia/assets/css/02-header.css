@@ -1,0 +1,232 @@
+/*
+ * Header: logo, menu, search, account and cart icons.
+ */
+
+.kv-header {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  position: relative;
+  z-index: 20;
+}
+
+.kv-header__row {
+  gap: 32px;
+}
+
+.kv-logo img {
+  height: 64px !important;
+  width: auto !important;
+  transform: translateY(-20%);
+}
+
+.kv-logo {
+  flex-shrink: 0;
+}
+
+.kv-nav {
+  flex: 1;
+}
+
+.kv-nav .wp-block-navigation__container {
+  gap: 24px;
+}
+
+.kv-nav .wp-block-navigation-item__content {
+  padding: 4px 0;
+}
+
+.kv-nav .wp-block-navigation-item__content:hover,
+.kv-nav .current-menu-item > .wp-block-navigation-item__content {
+  text-decoration: underline;
+  text-decoration-thickness: 2.5px;
+  text-underline-offset: 7px;
+}
+
+.kv-nav a {
+  text-decoration: none;
+}
+
+.kv-tools {
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* Search (FiboSearch plugin) */
+.kv-tools .dgwt-wcas-search-wrapp {
+  width: 250px;
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+}
+
+.kv-tools .dgwt-wcas-sf-wrapp {
+  background: none !important;
+  padding: 0 !important;
+}
+
+.kv-tools .dgwt-wcas-search-input {
+  height: 48px !important;
+  border: var(--kv-b) !important;
+  border-radius: 999px !important;
+  background: var(--kv-paper) !important;
+  font: 16px var(--wp--preset--font-family--figtree) !important;
+  padding-left: 56px !important;
+  color: var(--kv-ink) !important;
+  box-shadow: none !important;
+}
+
+.kv-tools .dgwt-wcas-search-input::placeholder {
+  color: #7a6a64;
+}
+
+.kv-tools .dgwt-wcas-ico-magnifier {
+  left: 16px !important;
+  max-width: 18px;
+  fill: var(--kv-ink) !important;
+  opacity: 1 !important;
+}
+
+.kv-tools .dgwt-wcas-preloader {
+  right: 14px;
+}
+
+.dgwt-wcas-suggestions-wrapp {
+  border: var(--kv-b) !important;
+  border-radius: 18px !important;
+  overflow: hidden;
+  box-shadow: none !important;
+  margin-top: 6px;
+}
+
+.dgwt-wcas-suggestion {
+  font-family: var(--wp--preset--font-family--figtree);
+}
+
+.dgwt-wcas-suggestion-selected {
+  background: var(--kv-peach-2) !important;
+}
+
+.dgwt-wcas-st strong,
+.dgwt-wcas-sp {
+  font-weight: 700;
+}
+
+/* Account and cart icons */
+.kv-icon {
+  margin: 0;
+}
+
+.kv-icon a,
+.kv-icon .wc-block-mini-cart__button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: grid !important;
+  place-items: center;
+  padding: 0 !important;
+  position: relative;
+  background: var(--kv-ink);
+  color: var(--kv-paper) !important;
+  border: 0;
+}
+
+.kv-icon--light a {
+  background: var(--kv-paper);
+  color: var(--kv-ink) !important;
+  border: var(--kv-b);
+}
+
+.kv-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.kv-icon .wc-block-mini-cart__amount {
+  display: none !important;
+}
+
+.kv-icon .wc-block-mini-cart__quantity-badge {
+  display: grid;
+  place-items: center;
+}
+
+.kv-icon .wc-block-mini-cart__badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  left: auto;
+  transform: none;
+  background: var(--wp--preset--color--orange) !important;
+  color: var(--kv-ink) !important;
+  font: 800 12px var(--kv-head);
+  min-width: 22px;
+  height: 22px;
+  border-radius: 99px;
+  border: 2px solid var(--kv-ink);
+  padding: 0 4px;
+  margin: 0;
+}
+
+.kv-icon .wc-block-mini-cart__icon {
+  width: 22px;
+  height: 22px;
+  margin: 0;
+}
+
+.wc-block-customer-account__account-icon {
+  width: 22px !important;
+  height: 22px !important;
+}
+
+/* Mobile menu */
+.kv-nav .wp-block-navigation__responsive-container-open {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: var(--kv-b);
+  background: var(--kv-paper);
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width:599px) {
+  .kv-nav {
+    flex: 0 0 auto;
+    order: 3;
+  }
+  .kv-nav .wp-block-navigation__responsive-container-open {
+    display: flex;
+  }
+}
+
+.kv-nav .wp-block-navigation__responsive-container.is-menu-open {
+  padding: 24px;
+}
+
+.kv-nav .is-menu-open .wp-block-navigation-item__content {
+  font: 800 26px var(--kv-head) !important;
+}
+
+.kv-nav .is-menu-open .wp-block-navigation__container {
+  gap: 14px;
+}
+
+/* "Demo store" bar above the header */
+.kv-demo-bar {
+  background: var(--kv-ink);
+  color: var(--kv-peach);
+  padding: 9px 16px !important;
+  margin: 0 !important;
+}
+
+.kv-demo-bar p {
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0;
+  font-weight: 500;
+}
+
+.kv-demo-bar strong {
+  color: var(--wp--preset--color--butter);
+  font-weight: 700;
+}

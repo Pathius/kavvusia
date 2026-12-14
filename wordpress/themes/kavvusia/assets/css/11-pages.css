@@ -1,0 +1,120 @@
+/*
+ * Other pages: coffee finder, order tracking, downloads.
+ */
+
+/* Coffee finder (Dobierz kawę) */
+.kv-dobierz {
+  gap: 22px !important;
+}
+
+.kv-dobierz__krok {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.kv-dobierz__krok > * {
+  margin: 0 !important;
+}
+
+.kv-dobierz__opcje {
+  gap: 8px !important;
+  margin-top: 6px !important;
+}
+
+.kv-dobierz {
+  grid-template-columns: repeat(3,minmax(0,1fr)) !important;
+}
+
+.kv-dobierz__krok .is-style-kv-num {
+  align-self: flex-start;
+}
+
+@media (max-width:900px) {
+  .kv-dobierz {
+    grid-template-columns: minmax(0,1fr) !important;
+  }
+}
+
+/* Order tracking (WooCommerce form) */
+.woocommerce-form-track-order {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: flex-end;
+  margin-top: 20px;
+}
+
+.woocommerce-form-track-order > p:first-child {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.woocommerce-form-track-order .form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  flex: 1;
+  min-width: 200px;
+}
+
+.woocommerce-form-track-order input.input-text {
+  border: var(--kv-b);
+  border-radius: 999px;
+  height: 50px;
+  padding: 0 18px;
+  background: var(--kv-paper);
+  font: 16px var(--wp--preset--font-family--figtree);
+}
+
+.woocommerce-form-track-order button {
+  background: var(--kv-ink);
+  color: var(--kv-paper);
+  border: 0;
+  border-radius: 999px;
+  height: 50px;
+  padding: 0 28px;
+  font: 700 17px var(--kv-head);
+  cursor: pointer;
+}
+
+/* Downloads (Download Monitor plugin) */
+.kv-downloads .download-box {
+  background: var(--kv-paper);
+  border: var(--kv-b);
+  border-radius: 24px;
+  padding: 24px 26px;
+  margin: 0 0 18px;
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 18px;
+  align-items: center;
+}
+
+.kv-downloads .download-box img {
+  max-width: 90px;
+  height: auto;
+}
+
+.kv-downloads .download-box h4 {
+  font: 800 22px var(--kv-head);
+  margin: 0 0 6px;
+}
+
+.kv-downloads .download-box .download-button {
+  display: inline-block;
+  background: var(--kv-ink);
+  color: var(--kv-paper) !important;
+  border-radius: 999px;
+  padding: 10px 20px;
+  font: 700 15px var(--kv-head);
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.kv-downloads .download-box .download-button small {
+  display: block;
+  font-weight: 500;
+  opacity: .8;
+}

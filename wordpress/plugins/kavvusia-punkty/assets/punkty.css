@@ -1,0 +1,28 @@
+/* Kavvusia Punkty – zakładka „Punkty” w Moim koncie i notka przy produkcie. Kolory z motywu (zmienne theme.json), z zapasem. */
+.kvp{--kvp-ink:var(--wp--preset--color--ink,#141010);--kvp-paper:var(--wp--preset--color--paper,#FFFDF9);--kvp-accent:var(--wp--preset--color--orange,#E2652F);--kvp-soft:var(--wp--preset--color--peach-light,#F9E8DC)}
+.kvp-balance{background:var(--kvp-paper);border:3px solid var(--kvp-ink);border-radius:24px;padding:24px 28px;margin-bottom:28px}
+.kvp-balance__label{display:block;font-weight:700;opacity:.75}
+.kvp-balance__num{display:block;font-size:clamp(40px,6vw,64px);line-height:1.05;font-weight:900;letter-spacing:-.03em}
+.kvp-balance__num.is-negative{color:#b3261e}
+.kvp-balance__how{margin:.6em 0 0}
+.kvp-progress{height:14px;border:2.5px solid var(--kvp-ink);border-radius:99px;background:var(--kvp-soft);overflow:hidden;margin-top:16px}
+.kvp-progress span{display:block;height:100%;background:var(--kvp-accent)}
+.kvp-progress__txt{margin:.5em 0 0;font-weight:600}
+.kvp-alert{background:#fde7e4;border:2px solid #b3261e;border-radius:14px;padding:10px 14px}
+.kvp-h{margin:32px 0 14px}
+.kvp-rewards{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}
+.kvp-reward{display:flex;flex-direction:column;gap:6px;align-items:flex-start;background:var(--kvp-paper);border:3px solid var(--kvp-ink);border-radius:22px;padding:18px 20px;margin:0}
+.kvp-reward.is-available{background:var(--wp--preset--color--butter,#F3C86A)}
+.kvp-reward__value{font-size:32px;font-weight:900;letter-spacing:-.02em}
+.kvp-reward__cost{font-weight:700}
+.kvp-reward__btn{margin-top:8px}
+.kvp-reward__btn[disabled]{opacity:.45;cursor:not-allowed}
+.kvp-note{font-size:.9em;opacity:.8;margin-top:14px}
+.kvp-table{width:100%}
+.kvp-table td.is-plus{color:#2e6b2f;font-weight:700}
+.kvp-table td.is-minus{color:#b3261e;font-weight:700}
+.kvp-status{display:inline-block;border:2px solid var(--kvp-ink);border-radius:99px;padding:1px 10px;font-size:.85em;font-weight:700}
+.kvp-status--active{background:var(--wp--preset--color--sage,#C3CC7B)}
+.kvp-status--used,.kvp-status--expired{opacity:.6}
+.kvp-info{margin:14px 0 0;padding:10px 14px;border:2.5px dashed var(--wp--preset--color--ink,#141010);border-radius:14px;font-size:.95em}
+.kvp-info a{font-weight:700}
