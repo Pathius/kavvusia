@@ -6,6 +6,13 @@ Statyczny prototyp (HTML/CSS/JS) sklepu internetowego palarni kawy **Kavvusia** 
 
 Docelowo strona zostanie przeniesiona na WordPress + WooCommerce.
 
+## WordPress
+
+- `wordpress/themes/kavvusia/` – motyw blokowy sklepu (opis w jego README)
+- `wordpress/plugins/kavvusia-punkty/` – wtyczka z programem punktów lojalnościowych
+
+Reszta sklepu (filtry, warianty, koszyk) działa na blokach WooCommerce.
+
 ## Uruchomienie lokalnie
 
 Koszyk zapisuje się w `localStorage`, więc stronę trzeba serwować przez serwer (nie `file://`):

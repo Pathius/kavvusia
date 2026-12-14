@@ -1,0 +1,377 @@
+/*
+ * Page sections: hero, tiles, brewing guide, panels.
+ */
+
+.is-style-kv-sekcja {
+  padding-top: var(--kv-sec);
+  padding-bottom: var(--kv-sec);
+}
+
+.is-style-kv-sekcja.kv-tight-top {
+  padding-top: 20px;
+}
+
+.is-style-kv-sekcja-biala {
+  background: var(--kv-paper);
+  border-top: var(--kv-b);
+  border-bottom: var(--kv-b);
+  padding-top: var(--kv-sec);
+  padding-bottom: var(--kv-sec);
+}
+
+.is-style-kv-sekcja-biala + .is-style-kv-sekcja-biala {
+  border-top: 0;
+}
+
+.kv-main > .is-style-kv-sekcja-biala:last-child,
+.wp-block-post-content > .is-style-kv-sekcja-biala:last-child {
+  border-bottom: 0;
+}
+
+.kv-section-tail {
+  padding-bottom: var(--kv-sec);
+}
+
+.kv-sec-head {
+  gap: 30px;
+  margin-bottom: 36px !important;
+}
+
+.kv-sec-head h2 {
+  margin: 0;
+}
+
+.kv-sec-head .is-style-kv-lead {
+  margin-bottom: 0;
+}
+
+/* Home page hero */
+.kv-hero {
+  padding-top: 24px;
+  padding-bottom: 56px;
+  gap: 40px;
+}
+
+.kv-hero .wp-block-columns {
+  gap: 40px;
+}
+
+.kv-hero .woocommerce-breadcrumb {
+  margin-bottom: 18px;
+}
+
+.kv-hero__art .wp-block-image {
+  max-width: 420px;
+  width: 100%;
+  margin-left: auto;
+}
+
+.kv-hero--home {
+  padding-bottom: 80px;
+}
+
+.kv-hero--home .kv-hero__art .wp-block-image {
+  max-width: 580px;
+}
+
+.kv-hero__title {
+  font-size: clamp(54px,7.4vw,108px) !important;
+}
+
+.kv-hero--home .is-style-kv-lead {
+  font-size: 22px;
+}
+
+.kv-hero--small {
+  padding-bottom: 30px;
+}
+
+.kv-hero__art--small .wp-block-image {
+  max-width: 300px;
+}
+
+.kv-art-big {
+  max-width: none !important;
+}
+
+/* Illustrations on colour blobs ("Plamy: …" image style) */
+.wp-block-image[class*="is-style-kv-plam"] {
+  position: relative;
+  aspect-ratio: 1/1;
+  background-repeat: no-repeat;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.wp-block-image[class*="is-style-kv-plam"] img {
+  display: block;
+  width: 88%;
+  margin: 6% auto 0;
+  position: relative;
+}
+
+.wp-block-image[class*="is-style-kv-plam"] a {
+  display: block;
+}
+
+/* "Czym parzysz?" tiles */
+.kv-methods {
+  margin-top: 44px !important;
+  gap: 22px;
+}
+
+.kv-method {
+  text-align: center;
+  padding: 6px 6px 18px;
+  transition: transform .25s;
+}
+
+.kv-method:hover {
+  transform: translateY(-6px) rotate(-1.5deg);
+}
+
+.kv-method h3 {
+  font-size: 30px;
+  margin-top: 6px;
+}
+
+.kv-method h3 a {
+  text-decoration: none;
+}
+
+.kv-method p {
+  font-size: 16px;
+  margin-top: 4px;
+}
+
+.kv-method .wp-block-image {
+  margin-bottom: 0;
+}
+
+/* Brewing guide box */
+.kv-boxsec {
+  padding-top: 100px;
+  padding-bottom: 110px;
+}
+
+.kv-boxstage {
+  position: relative;
+  max-width: 1000px;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-top: 270px;
+}
+
+.kv-peek {
+  position: absolute !important;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  width: 340px;
+  z-index: 3;
+  margin: 0 !important;
+}
+
+.is-style-kv-plama {
+  position: relative;
+  z-index: 2;
+  padding: 96px 120px 100px !important;
+  text-align: center;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' preserveAspectRatio='none'%3E%3Cpath fill='%23E2652F' d='M14 64C8 26 52 6 104 6s92 10 92 58c0 30-6 56 0 84 6 32-34 48-86 50S16 192 8 160c-6-28 12-56 6-96z'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+}
+
+.is-style-kv-plama h2 {
+  font-size: clamp(38px,4.8vw,62px);
+}
+
+.is-style-kv-plama .is-style-kv-lead {
+  font-weight: 700;
+  margin: 20px auto 0;
+  max-width: none;
+}
+
+.is-style-kv-plama p {
+  max-width: 60ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.is-style-kv-plama .wp-block-buttons {
+  justify-content: center;
+}
+
+/* Brewing guide page */
+.kv-step-wrap {
+  border-top: var(--kv-b);
+  padding-top: 50px;
+  padding-bottom: 50px;
+  scroll-margin-top: 20px;
+}
+
+.kv-step-wrap:first-of-type {
+  margin-top: 20px;
+}
+
+.kv-step {
+  gap: 50px !important;
+}
+
+.kv-step__art .wp-block-image {
+  max-width: 380px;
+}
+
+.kv-step h2 {
+  margin-top: 0;
+}
+
+.kv-step p {
+  font-size: 18.5px;
+  line-height: 1.65;
+  max-width: 60ch;
+}
+
+.kv-step .is-style-kv-num {
+  font-size: 20px;
+}
+
+@media (min-width:782px) {
+  .is-style-kv-odwrocone {
+    flex-direction: row-reverse;
+  }
+}
+
+.kv-cheat {
+  margin-top: 26px !important;
+  gap: 16px;
+}
+
+.kv-cheat .is-style-kv-panel {
+  padding: 20px;
+  height: 100%;
+}
+
+.kv-cheat h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+#sciaga {
+  scroll-margin-top: 20px;
+}
+
+/* Panels and colour backgrounds */
+.is-style-kv-panel {
+  border: var(--kv-b);
+  border-radius: 24px;
+  background: var(--kv-paper);
+  padding: 26px;
+}
+
+.is-style-kv-panel-peach {
+  border: var(--kv-b);
+  border-radius: 24px;
+  background: var(--kv-peach-2);
+  padding: 26px;
+}
+
+.is-style-kv-panel h3,
+.is-style-kv-panel-peach h3 {
+  font-size: 24px;
+  margin-bottom: 14px;
+}
+
+.kv-c-butter {
+  --kv-c: var(--wp--preset--color--butter);
+}
+
+.kv-c-sage {
+  --kv-c: var(--wp--preset--color--sage);
+}
+
+.kv-c-lilac {
+  --kv-c: var(--wp--preset--color--lilac);
+}
+
+.kv-c-salmon {
+  --kv-c: var(--wp--preset--color--salmon);
+}
+
+.kv-c-mint {
+  --kv-c: var(--wp--preset--color--mint);
+}
+
+.is-style-kv-panel[class*="kv-c-"],
+.is-style-kv-avatar[class*="kv-c-"] {
+  background: var(--kv-c);
+}
+
+.is-style-kv-sciaga table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.is-style-kv-sciaga td {
+  border: 0;
+  padding: 4px 0;
+  font-size: 15.5px;
+}
+
+.is-style-kv-sciaga td:last-child {
+  text-align: right;
+}
+
+.is-style-kv-sciaga {
+  margin: 0;
+}
+
+.kv-team {
+  gap: 18px;
+  margin-top: 30px !important;
+}
+
+.kv-member {
+  text-align: center;
+  height: 100%;
+}
+
+.kv-member h3 {
+  font-size: 22px;
+}
+
+.kv-faq h3 {
+  margin-bottom: 12px;
+}
+
+.wp-block-details {
+  margin-bottom: 10px;
+}
+
+.wp-block-details summary {
+  font: 800 18px var(--kv-head);
+  cursor: pointer;
+}
+
+.wp-block-details p {
+  margin-top: 8px;
+}
+
+.kv-form .wpcf7 {
+  margin: 0;
+}
+
+/* Section content uses the wide layout, not the narrow text column */
+.is-style-kv-sekcja > *,
+.is-style-kv-sekcja-biala > *,
+.kv-hero > *,
+.kv-section-tail > *,
+.kv-step-wrap > * {
+  max-width: var(--wp--style--global--wide-size) !important;
+}
+
+.kv-boxsec > .kv-boxstage {
+  max-width: 1000px !important;
+}
+
+.kv-section-tail .wp-block-columns {
+  gap: 28px;
+}

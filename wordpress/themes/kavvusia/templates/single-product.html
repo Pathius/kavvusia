@@ -1,0 +1,59 @@
+<!-- wp:template-part {"slug":"header","tagName":"div","area":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"kv-main kv-product-page","layout":{"type":"constrained"}} -->
+<main class="wp-block-group kv-main kv-product-page"><!-- wp:group {"align":"wide","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide"><!-- wp:woocommerce/breadcrumbs /-->
+
+<!-- wp:woocommerce/store-notices /--></div>
+<!-- /wp:group -->
+
+<!-- wp:columns {"align":"wide","className":"kv-pd"} -->
+<div class="wp-block-columns alignwide kv-pd"><!-- wp:column {"className":"kv-pd__media"} -->
+<div class="wp-block-column kv-pd__media"><!-- wp:woocommerce/product-image-gallery /--></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"className":"kv-pd__info"} -->
+<div class="wp-block-column kv-pd__info"><!-- wp:post-terms {"term":"product_cat","className":"kv-pd__cat"} /-->
+
+<!-- wp:post-title {"level":1,"fontSize":"xx-large","__woocommerceNamespace":"woocommerce/product-query/product-title"} /-->
+
+<!-- wp:woocommerce/product-rating /-->
+
+<!-- wp:post-excerpt {"className":"kv-pd__desc","__woocommerceNamespace":"woocommerce/product-query/product-summary"} /-->
+
+<!-- wp:woocommerce/product-price {"className":"kv-pd__price"} /-->
+
+<!-- wp:woocommerce/add-to-cart-form /-->
+
+<!-- wp:paragraph {"className":"kv-pd__ship"} -->
+<p class="kv-pd__ship">Palimy w piątek, wysyłamy w poniedziałek. Darmowa dostawa od 99 zł.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+
+<!-- wp:woocommerce/product-details {"align":"wide","className":"kv-pd__details"} /-->
+
+<!-- wp:heading {"align":"wide","className":"kv-related-h"} -->
+<h2 class="wp-block-heading alignwide kv-related-h">Może Ci też zasmakować</h2>
+<!-- /wp:heading -->
+
+<!-- wp:woocommerce/product-collection {"queryId":2,"query":{"perPage":4,"pages":1,"offset":0,"postType":"product","order":"asc","orderBy":"title","search":"","exclude":[],"inherit":false,"taxQuery":[],"isProductCollectionBlock":true,"featured":false,"woocommerceOnSale":false,"woocommerceStockStatus":["instock","outofstock","onbackorder"],"woocommerceAttributes":[],"woocommerceHandPickedProducts":[],"relatedBy":{"categories":true,"tags":false}},"tagName":"div","displayLayout":{"type":"flex","columns":4,"shrinkColumns":true},"dimensions":{"widthType":"fill"},"collection":"woocommerce/product-collection/related","hideControls":["inherit"],"queryContextIncludes":["collection"],"align":"wide","className":"kv-related"} -->
+<div class="wp-block-woocommerce-product-collection alignwide kv-related"><!-- wp:woocommerce/product-template {"className":"kv-grid"} -->
+<!-- wp:woocommerce/product-image {"showSaleBadge":false,"isDescendentOfQueryLoop":true,"className":"kv-card__img"} /-->
+
+<!-- wp:group {"className":"kv-card__body","layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group kv-card__body"><!-- wp:post-terms {"term":"product_tag","className":"kv-card__tag"} /-->
+
+<!-- wp:post-title {"level":3,"isLink":true,"className":"kv-card__title","__woocommerceNamespace":"woocommerce/product-collection/product-title"} /-->
+
+<!-- wp:group {"className":"kv-card__buy","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group kv-card__buy"><!-- wp:woocommerce/product-price {"isDescendentOfQueryLoop":true,"className":"kv-card__price"} /-->
+
+<!-- wp:woocommerce/product-button {"isDescendentOfQueryLoop":true,"className":"kv-card__btn"} /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+<!-- /wp:woocommerce/product-template --></div>
+<!-- /wp:woocommerce/product-collection --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"div","area":"footer"} /-->

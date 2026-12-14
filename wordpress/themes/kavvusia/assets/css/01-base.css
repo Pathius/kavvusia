@@ -1,0 +1,80 @@
+/*
+ * Base: variables used by the other files
+ * and a few site-wide defaults.
+ */
+
+:root {
+  --kv-ink: var(--wp--preset--color--ink);
+  --kv-paper: var(--wp--preset--color--paper);
+  --kv-peach: var(--wp--preset--color--peach);
+  --kv-peach-2: var(--wp--preset--color--peach-light);
+  --kv-b: 2.5px solid var(--wp--preset--color--ink);
+  --kv-head: var(--wp--preset--font-family--gabarito);
+  --kv-sec: clamp(52px,7.5vw,90px);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--kv-ink);
+  color: var(--kv-peach);
+}
+
+:where(input,textarea,select) {
+  caret-color: var(--wp--preset--color--orange);
+}
+
+:focus-visible {
+  outline: 3px solid var(--kv-ink);
+  outline-offset: 3px;
+}
+
+img {
+  height: auto;
+}
+
+.wp-site-blocks {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.wp-site-blocks > * {
+  margin-block-start: 0 !important;
+}
+
+.wp-site-blocks > main,
+.wp-site-blocks > .kv-main {
+  flex: 1;
+}
+
+.kv-main {
+  padding-bottom: var(--kv-sec);
+}
+
+.kv-main:has(>.alignfull:last-child.is-style-kv-sekcja-biala),
+.kv-main:has(>.wp-block-post-content>.alignfull:last-child) {
+  padding-bottom: 0;
+}
+
+.kv-small {
+  font-size: 14px;
+}
+
+.kv-mt {
+  margin-top: 70px !important;
+}
+
+/* Width and height include border and padding */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
